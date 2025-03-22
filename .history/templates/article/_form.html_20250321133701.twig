@@ -1,0 +1,12 @@
+
+
+
+
+{{ form_start(form) }}
+   {# {{ form_widget(form) }} #}
+   AAAAAAAAAAAAAAAAAAAAA<br>
+   {{ form_row(form.title) }}
+   BBBBBBBBBBBBBBBBBBBBB<br>
+   {{ form_row(form.content) }}
+    <button class="btn">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }}
